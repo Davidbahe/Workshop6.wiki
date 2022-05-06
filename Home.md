@@ -34,14 +34,17 @@ Frecuencia de Muestreo: 157 Hz (máx.)
 ## Sensor BME280
 
 
+
 ## Raspberry pi 3
+
 Este es un ordenador de muy bajo coste y que tiene un formato compacto que se creó con el fin de brindar a cualquier persona la posibilidad de desarrollar prototipos informáticos, este es comúnmente utilizado en los procesos de formación de informática y electrónica en los centros educativos.
 
 Todos los diseños de Raspberry Pi se basan en el hardware libre y habitualmente se utilizan también sistemas operativos libres basados en GNU/Linux. Su funcionamiento es el mismo que el que tiene un computador de mesa, debido a que posee los mismos componentes. Tiene un modelo de memoria RAM, dispone de varias salidas de video, algunas versiones poseen conector jack de 4 polos para la entrada y salida de audio, cuenta con lector de tarjetas y puertos USB. Las versiones más recientes incluso cuentan con conector Ethernet, tarjetas de Wifi y Bluetooth integradas. 
 
-Entre las distintas aplicaciones se destacan el poder manejar un mundo del video juego Minecraft, crear sistemas destinador a videoconferencias, medir la calidad del aire, implementar sistemas de seguridad, entre muchas cosas más.
+Entre las distintas aplicaciones se destacan el poder manejar un mundo del video juego Minecraft, crear sistemas destinados a videoconferencias, medir la calidad del aire, implementar sistemas de seguridad, entre muchas cosas más.
 
 ![image](https://user-images.githubusercontent.com/62405298/166979709-fd432cdd-0ea4-4a94-aab0-816180498c1b.png)
+
 ## Azure IoT Hub
 
 ![image](https://user-images.githubusercontent.com/62405298/167039561-f8aa45cc-db2e-4c7a-b574-d60703755f59.png)
