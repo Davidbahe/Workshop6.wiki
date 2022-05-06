@@ -49,10 +49,9 @@ Entre las distintas aplicaciones se destacan el poder manejar un mundo del video
 ![image](https://user-images.githubusercontent.com/62405298/166979709-fd432cdd-0ea4-4a94-aab0-816180498c1b.png)
 
 ## Azure IoT Hub
-
+El uso de Azure 
 ![image](https://user-images.githubusercontent.com/62405298/167039561-f8aa45cc-db2e-4c7a-b574-d60703755f59.png)
 
-![image](https://user-images.githubusercontent.com/62405298/167039678-ae979366-a763-4837-9656-2d7c3d7d2c8b.png)
 
 ![image](https://user-images.githubusercontent.com/62405298/167039788-54e99738-4791-405f-90db-e4dca756fe9a.png)
 
@@ -74,7 +73,7 @@ Se copia y pega la clave principal en el simulador de Raspberry PI y se ejecuta 
 
 ![image](https://user-images.githubusercontent.com/62405298/167043595-f058f950-461e-499c-afb4-ecce79d24153.png)
  
-Se evidencia la llegada de los mensajes al 
+Se evidencian los mensajes de entrada a la nube de Azure, lo cual indica que la implementación fue realizada con exito
 ![image](https://user-images.githubusercontent.com/62405298/167043859-37efc9bf-d203-4fb4-9df8-31a2c2b635d5.png)
 
 Referencias:
