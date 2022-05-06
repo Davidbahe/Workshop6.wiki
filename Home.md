@@ -4,6 +4,10 @@ En el siguiente laboratorio haremos una introducción para comenzar a trabajar e
 
 ## Sensor BME280
 
+
+## Conectividad
+
+
  
 # Desarrollo
 ## Raspberry PI 
