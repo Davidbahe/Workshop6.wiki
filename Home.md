@@ -11,6 +11,9 @@ Crear un centro de IoT para posteriormente registrar un dispositivo que se ejecu
 
 ## Elementos de la practica
 
+
+## Sensor BME280
+
 Sensor digital BME280 : Este sensor se caracteriza porque tiene la capacidad de integrar en un solo dispositivo sensores de presión atmosférica, temperatura y de humedad relativa, además lo hace con un excelente margen de precisión, bajo consumo energético y posee un formato ultra compacto.
 Este tipo de sensor se suele usar para calcular la altitud con gran precisión, por lo que se utiliza normalmente en sistemas de Autopiloto de Drones (UAVs). También se emplea para monitorear el clima, para IoT, automatización del hogar, entre otras cosas.
 
@@ -30,9 +33,6 @@ Rango de altura medible: 0-9100 metros
 Ultra-bajo consumo de energía
 Completamente calibrado
 Frecuencia de Muestreo: 157 Hz (máx.)
-
-## Sensor BME280
-
 
 
 ## Raspberry pi 3
