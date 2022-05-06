@@ -71,3 +71,13 @@ Se copia y pega la clave principal en el simulador de Raspberry PI y se ejecuta 
 Se evidencia la llegada de los mensajes al 
 ![image](https://user-images.githubusercontent.com/62405298/167043859-37efc9bf-d203-4fb4-9df8-31a2c2b635d5.png)
 
+Referencias:
+
+K. (2022, 22 abril). Conexión del simulador web de Raspberry Pi a Azure IoT Hub (Node.js). Microsoft Docs. Recuperado 5 de mayo de 2022, de https://docs.microsoft.com/es-es/azure/iot-hub/iot-hub-raspberry-pi-web-simulator-get-started 
+
+Solé, R. (2021, 15 septiembre). Raspberry Pi: Crea proyectos DIY por muy poco dinero. Profesional Review. Recuperado 5 de mayo de 2022, de https://www.profesionalreview.com/2021/07/18/que-es-raspberry-pi/#:%7E:text=sobre%20Raspberry%20Pi-,Qu%C3%A9%20es%20Raspberry%20Pi,y%20electr%C3%B3nica%20en%20los%20colegios. 
+
+Sensor de Presión, Temperatura y Humedad BME280. (s. f.). Naylamp Mechatronics - Perú. Recuperado 5 de mayo de 2022, de https://naylampmechatronics.com/sensores-posicion-inerciales-gps/357-sensor-de-presion-temperatura-y-humedad-bme280.html 
+
+K. (2022, 27 abril). Conceptos de IoT y Azure IoT Hub. Microsoft Docs. Recuperado 5 de mayo de 2022, de https://docs.microsoft.com/es-es/azure/iot-hub/iot-concepts-and-iot-hub  
+
