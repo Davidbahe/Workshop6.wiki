@@ -49,7 +49,8 @@ Entre las distintas aplicaciones se destacan el poder manejar un mundo del video
 ![image](https://user-images.githubusercontent.com/62405298/166979709-fd432cdd-0ea4-4a94-aab0-816180498c1b.png)
 
 ## Azure IoT Hub
-El uso de Azure 
+El uso de Azure IoT nos permite crear la conexión con el simulador de Raspberry, permitiendo utilizar los servicios como estudiantes.
+
 ![image](https://user-images.githubusercontent.com/62405298/167039561-f8aa45cc-db2e-4c7a-b574-d60703755f59.png)
 
 
@@ -63,20 +64,27 @@ El uso de Azure
 
 ![image](https://user-images.githubusercontent.com/62405298/167041056-9a31d602-8860-43d0-834b-2f553b5b4944.png)
 
+La creación de nuevo dispositivo permite el acceso a la nueva clave para implementar la conexión.
+
 ![image](https://user-images.githubusercontent.com/62405298/167042180-7ffb8bad-b5bb-4fbc-b444-dd49357fcc65.png)
 
 ![image](https://user-images.githubusercontent.com/62405298/167042312-b37504cf-73d8-4498-a204-f5456297d9ea.png)
 
 ![image](https://user-images.githubusercontent.com/62405298/167042419-65e01d67-85cc-432f-b68c-c718e6d8efbc.png)
 
-Se copia y pega la clave principal en el simulador de Raspberry PI y se ejecuta el código en "RUN"
+Se copia y pega la clave principal en el simulador de Raspberry PI en la línea 15 entre los paréntesis cuadrados y con el apostrofe. Por ultimo se ejecuta el código en "RUN".
 
 ![image](https://user-images.githubusercontent.com/62405298/167043595-f058f950-461e-499c-afb4-ecce79d24153.png)
  
-Se evidencian los mensajes de entrada a la nube de Azure, lo cual indica que la implementación fue realizada con exito
+Se evidencian los mensajes de entrada a la nube de Azure, lo cual indica que la implementación fue realizada con éxito
 ![image](https://user-images.githubusercontent.com/62405298/167043859-37efc9bf-d203-4fb4-9df8-31a2c2b635d5.png)
 
-Referencias:
+### Sugerencias
+
+Al momento de crear el nuevo dispositivo, si este no se permite crear por algún complemento de Azure, lo mejor es recargar la pagina y dirigirse al solucionador de problemas frecuentes de IoT en la plataforma de Azure.
+
+En caso de que Raspberry Simulator no permita el uso de la contraseña, se recomienda verificar la clave y por ultimo usar el botón RESET del código del programa
+## Referencias:
 
 K. (2022, 22 abril). Conexión del simulador web de Raspberry Pi a Azure IoT Hub (Node.js). Microsoft Docs. Recuperado 5 de mayo de 2022, de https://docs.microsoft.com/es-es/azure/iot-hub/iot-hub-raspberry-pi-web-simulator-get-started 
 
