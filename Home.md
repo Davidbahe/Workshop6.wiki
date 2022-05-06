@@ -1,21 +1,45 @@
-# Descripción 
+# Introducción:
 
-En el siguiente laboratorio haremos una introducción para comenzar a trabajar en el simulador de Raspberry PI. A través de Azure IoT hub y dar la conexión virtual. 
+El internet de las cosas o también conocido comúnmente como IoT, se basa en una red de dispositivos físicos que se conectan a internet y pueden interactuar dinámicamente con la red y otros dispositivos adicionales. Este concepto se ha convertido en una tendencia mundial y actualmente hay más de diez mil millones de dispositivos conectados alrededor del mundo y cada día, esta cifra sigue aumentando de manera exponencial.(2022) 
+
+Por otro lado, Azure IoT es un servicio administrado hospedado en la nube que nos va permitir esta interacción entre una aplicación IoT y los dispositivos que se tengan conectados. Esta plataforma brinda amplias posibilidades, entre ellas el poder vincular cualquier tipo de dispositivo y a su vez las soluciones back-end que se dispongan para su funcionamiento. Dicho esto, en esta práctica nos adentraremos al mundo de esta plataforma, aprendiendo sus conceptos básicos y poder trabajar con el simulador en línea de Raspberry Pi y establecer una conexión a la nube mediante Azure IoT Hub.
+
+## Objetivo
+
+Conocer y aplicar los conceptos básicos del simulador en línea Raspberry Pi.
+Crear un centro de IoT para posteriormente registrar un dispositivo que se ejecutará y permitirá enviar datos de los sensores a este.
+
+## Elementos de la practica
+
+Sensor digital BME280 : Este sensor se caracteriza porque tiene la capacidad de integrar en un solo dispositivo sensores de presión atmosférica, temperatura y de humedad relativa, además lo hace con un excelente margen de precisión, bajo consumo energético y posee un formato ultra compacto.
+Este tipo de sensor se suele usar para calcular la altitud con gran precisión, por lo que se utiliza normalmente en sistemas de Autopiloto de Drones (UAVs). También se emplea para monitorear el clima, para IoT, automatización del hogar, entre otras cosas.
+
+A continuación presentamos sus especificaciones técnicas: 
+
+Voltaje de Operación: 1.8V - 3.3V DC
+Interfaz de comunicación: I2C o SPI (3.3V)
+Rango de Presión: 300 a 1100 hPa (0.3-1.1bar)
+Resolución: 0.16 Pa
+Precisión absoluta: 1 hPa
+Rango de Temperatura: -40°C a 85°C
+Resolución de temperatura: 0.01°C
+Precisión Temperatura: 1°C
+Rango de Humedad Relativa: 0-100% RH
+Precisión de HR: +-3%
+Rango de altura medible: 0-9100 metros
+Ultra-bajo consumo de energía
+Completamente calibrado
+Frecuencia de Muestreo: 157 Hz (máx.)
 
 ## Sensor BME280
 
 
-## Conectividad
+## Raspberry pi 3
+Este es un ordenador de muy bajo coste y que tiene un formato compacto que se creó con el fin de brindar a cualquier persona la posibilidad de desarrollar prototipos informáticos, este es comúnmente utilizado en los procesos de formación de informática y electrónica en los centros educativos.
 
+Todos los diseños de Raspberry Pi se basan en el hardware libre y habitualmente se utilizan también sistemas operativos libres basados en GNU/Linux. Su funcionamiento es el mismo que el que tiene un computador de mesa, debido a que posee los mismos componentes. Tiene un modelo de memoria RAM, dispone de varias salidas de video, algunas versiones poseen conector jack de 4 polos para la entrada y salida de audio, cuenta con lector de tarjetas y puertos USB. Las versiones más recientes incluso cuentan con conector Ethernet, tarjetas de Wifi y Bluetooth integradas. 
 
- 
-# Desarrollo
-## Raspberry PI 
-Se debe ingresar al simulador de Raspberry PI, allí en el simulador de Raspberry PI se tienen tres secciones: 
- 
-Zona de montaje, Zona del código, y la zona de integración la consola. 
-
-Raspberry PI nos sirve como la parte física, aquí lo podemos comunicar con el laboratorio de pruebas de Azure en el que nos mostrará la conexión exitosa en la que se enviará la señal del led y se tomará como mensaje de prueba en la nube de Azure. 
+Entre las distintas aplicaciones se destacan el poder manejar un mundo del video juego Minecraft, crear sistemas destinador a videoconferencias, medir la calidad del aire, implementar sistemas de seguridad, entre muchas cosas más.
 
 ![image](https://user-images.githubusercontent.com/62405298/166979709-fd432cdd-0ea4-4a94-aab0-816180498c1b.png)
 ## Azure IoT Hub
