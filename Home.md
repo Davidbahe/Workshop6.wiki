@@ -1,3 +1,6 @@
+* David Fernando Barragan
+* Juan Diego Caicedo 
+
 # Introducción:
 
 El internet de las cosas o también conocido comúnmente como IoT, se basa en una red de dispositivos físicos que se conectan a internet y pueden interactuar dinámicamente con la red y otros dispositivos adicionales. Este concepto se ha convertido en una tendencia mundial y actualmente hay más de diez mil millones de dispositivos conectados alrededor del mundo y cada día, esta cifra sigue aumentando de manera exponencial.(2022) 
